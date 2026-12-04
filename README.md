@@ -64,3 +64,27 @@ The files folder contains the three text files produced in the sample run. The l
 ![N3 creating, reading, and updating text files](set1/n3-file-manager/screenshots/n3-create-read-update.png)
 
 ![N3 deleting a temporary file and listing the three sample files](set1/n3-file-manager/screenshots/n3-delete-list.png)
+
+## Set 2
+
+| Activity | Description |
+| --- | --- |
+| [N4 - Basic HTTP Server](set2/n4-server/) | Serves three HTML pages and an HTTP 404 page using the built-in http module. |
+
+### N4 - Basic HTTP Server
+
+From the repository root, run:
+
+```powershell
+node set2/n4-server/index.js
+```
+
+Visit [Home](http://127.0.0.1:8000/), [About](http://127.0.0.1:8000/about), [Contact](http://127.0.0.1:8000/contact), or [a missing page](http://127.0.0.1:8000/missing).
+
+![N4 Home page with name and section](set2/n4-server/screenshots/n4-home.png)
+
+![N4 About page](set2/n4-server/screenshots/n4-about.png)
+
+![N4 Contact page](set2/n4-server/screenshots/n4-contact.png)
+
+![N4 Page not found response](set2/n4-server/screenshots/n4-404.png)
