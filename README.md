@@ -70,6 +70,7 @@ The files folder contains the three text files produced in the sample run. The l
 | Activity | Description |
 | --- | --- |
 | [N4 - Basic HTTP Server](set2/n4-server/) | Serves three HTML pages and an HTTP 404 page using the built-in http module. |
+| [N5 - REST-style API](set2/n5-api/) | Lists, creates, updates, and deletes books through JSON HTTP endpoints. |
 
 ### N4 - Basic HTTP Server
 
@@ -88,3 +89,15 @@ Visit [Home](http://127.0.0.1:8000/), [About](http://127.0.0.1:8000/about), [Con
 ![N4 Contact page](set2/n4-server/screenshots/n4-contact.png)
 
 ![N4 Page not found response](set2/n4-server/screenshots/n4-404.png)
+
+### N5 - REST-style Books API
+
+From the repository root, run:
+
+```powershell
+node set2/n5-api/index.js
+```
+
+The server listens on port 8001. See the [N5 endpoint README](set2/n5-api/README.md) for request bodies and status codes.
+
+![N5 Postman request and 201 Created response for a new book](set2/n5-api/screenshots/n5-api-results.png)
