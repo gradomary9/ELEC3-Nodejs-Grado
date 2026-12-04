@@ -64,3 +64,61 @@ The files folder contains the three text files produced in the sample run. The l
 ![N3 creating, reading, and updating text files](set1/n3-file-manager/screenshots/n3-create-read-update.png)
 
 ![N3 deleting a temporary file and listing the three sample files](set1/n3-file-manager/screenshots/n3-delete-list.png)
+
+## Set 2
+
+| Activity | Description |
+| --- | --- |
+| [N4 - Basic HTTP Server](set2/n4-server/) | Serves three HTML pages and an HTTP 404 page using the built-in http module. |
+| [N5 - REST-style API](set2/n5-api/) | Lists, creates, updates, and deletes books through JSON HTTP endpoints. |
+| [N6 - Middleware and API Testing](set2/n6-middleware/) | Adds timestamped request logging and a shared JSON response header to the Books API. |
+
+### N4 - Basic HTTP Server
+
+From the repository root, run:
+
+```powershell
+node set2/n4-server/index.js
+```
+
+Visit [Home](http://127.0.0.1:8000/), [About](http://127.0.0.1:8000/about), [Contact](http://127.0.0.1:8000/contact), or [a missing page](http://127.0.0.1:8000/missing).
+
+![N4 Home page with name and section](set2/n4-server/screenshots/n4-home.png)
+
+![N4 About page](set2/n4-server/screenshots/n4-about.png)
+
+![N4 Contact page](set2/n4-server/screenshots/n4-contact.png)
+
+![N4 Page not found response](set2/n4-server/screenshots/n4-404.png)
+
+### N5 - REST-style Books API
+
+From the repository root, run:
+
+```powershell
+node set2/n5-api/index.js
+```
+
+The server listens on port 8001. See the [N5 endpoint README](set2/n5-api/README.md) for request bodies and status codes.
+
+![N5 Postman request and 201 Created response for a new book](set2/n5-api/screenshots/n5-api-results.png)
+
+### N6 - Middleware and API Testing
+
+From the repository root, run:
+
+```powershell
+node set2/n6-middleware/index.js
+```
+
+The server listens on port 8002. See the [N6 endpoint README](set2/n6-middleware/README.md) and [middleware answers](set2/n6-middleware/N6_answers.docx).
+
+![N6 Postman response listing all books](set2/n6-middleware/screenshots/n6-get-all.png)
+
+![N6 Postman response showing one book](set2/n6-middleware/screenshots/n6-get-one.png)
+
+![N6 Postman response showing a created book](set2/n6-middleware/screenshots/n6-post.png)
+
+![N6 Postman response showing an updated book](set2/n6-middleware/screenshots/n6-put.png)
+
+![N6 successful deletion with all five timestamped request logs in the terminal](set2/n6-middleware/screenshots/n6-delete.png)
